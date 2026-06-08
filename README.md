@@ -1,16 +1,79 @@
-## Hi there 👋
+# Hi there, I'm Akshra Tiwari 👋
 
-<!--
-**Akshra-Tiwari/Akshra-Tiwari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Java Enthusiast | B.Tech CSE '27
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about building impactful web applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 I enjoy developing full-stack applications using modern technologies and continuously improving my problem-solving skills through Data Structures & Algorithms.
+
+---
+
+## 🚀 About Me
+
+* 🎓 B.Tech Computer Science Engineering Student (2027)
+* 💻 Full Stack Developer
+* 🌱 Currently learning Advanced Backend Development & System Design
+* 🧠 Solving Data Structures & Algorithms problems regularly
+* 🤖 Exploring AI-powered applications and integrations
+* 🎯 Open to Internship Opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+Java • JavaScript • TypeScript • SQL
+
+### Frontend
+
+React.js • Next.js • HTML • CSS • Tailwind CSS • Bootstrap
+
+### Backend
+
+Node.js • Express.js • REST APIs
+
+### Database
+
+MongoDB • MySQL
+
+### Tools & Platforms
+
+Git • GitHub • Firebase • Vercel • Postman • VS Code
+
+---
+
+## 🌟 Featured Projects
+
+### SWAN Protocol
+
+AI-powered water quality monitoring and analytics platform featuring real-time dashboards, authentication, data visualization, and intelligent insights.
+
+### Lost & Found Platform
+
+Full-stack application that helps users report, search, and recover lost items efficiently.
+
+### Real-Time Chat Application
+
+Backend-focused chat application with authentication, APIs, and scalable architecture.
+
+---
+
+## 📈 Current Focus
+
+* Full Stack Development
+* System Design
+* Backend Engineering
+* Data Structures & Algorithms
+* AI Integration in Web Applications
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: [www.linkedin.com/in/akshra-tiwari](https://www.linkedin.com/in/akshra-tiwari/)
+* GitHub: github.com/Akshra-Tiwari
+
+---
+
+### “Building, learning, and improving one project at a time.”
