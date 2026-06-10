@@ -73,7 +73,7 @@ Backend-focused chat application with authentication, APIs, and scalable archite
 
 * LinkedIn: [www.linkedin.com/in/akshra-tiwari](https://www.linkedin.com/in/akshra-tiwari/)
 * GitHub: github.com/Akshra-Tiwari
-
+* Portfolio: https://portfolio-akshra-tiwaris-projects.vercel.app/
 ---
 
 ### “Building, learning, and improving one project at a time.”
