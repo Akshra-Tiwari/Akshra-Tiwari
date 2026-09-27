@@ -1,79 +1,165 @@
 # Hi there, I'm Akshra Tiwari 👋
 
-### Full Stack Developer | Java Enthusiast | B.Tech CSE '27
+### Software Developer | Full Stack Developer | Java & DSA | B.Tech CSE '27
 
-I'm a Computer Science student passionate about building impactful web applications and solving real-world problems through technology.
+I'm a Computer Science Engineering student passionate about building full-stack applications, solving real-world problems through technology, and continuously improving my problem-solving skills.
 
-💻 I enjoy developing full-stack applications using modern technologies and continuously improving my problem-solving skills through Data Structures & Algorithms.
+I enjoy working across the stack — from designing responsive interfaces and REST APIs to implementing authentication, real-time communication, databases, and AI-powered features.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 B.Tech Computer Science Engineering Student (2027)
-* 💻 Full Stack Developer
-* 🌱 Currently learning Advanced Backend Development & System Design
-* 🧠 Solving Data Structures & Algorithms problems regularly
-* 🤖 Exploring AI-powered applications and integrations
-* 🎯 Open to Internship Opportunities
+- 🎓 B.Tech in Computer Science Engineering — 2027
+- 💻 Full Stack Developer
+- ☕ Strong interest in Java and Data Structures & Algorithms
+- 🧩 Solved **250+ DSA problems**
+- 🌐 Experienced with React.js, Next.js, Node.js, Express.js, MongoDB, and Firebase
+- 🔐 Interested in authentication, backend systems, REST APIs, and real-time applications
+- 🤖 Exploring AI/ML integration in web applications
+- 🏗️ Building and deploying full-stack projects
+- 🎯 Open to Software Engineering and Full Stack Development opportunities
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages
-
-Java • JavaScript • TypeScript • SQL
+Java • JavaScript • TypeScript • Python • SQL
 
 ### Frontend
-
-React.js • Next.js • HTML • CSS • Tailwind CSS • Bootstrap
+React.js • Next.js • HTML5 • CSS3 • Tailwind CSS
 
 ### Backend
-
 Node.js • Express.js • REST APIs
 
-### Database
+### Databases
+MongoDB • MySQL • Firebase Firestore
 
-MongoDB • MySQL
+### Authentication & Real-Time
+JWT • OAuth • Socket.io
+
+### AI / Machine Learning
+OpenAI API • Prompt Engineering • Machine Learning • Python Flask
 
 ### Tools & Platforms
-
-Git • GitHub • Firebase • Vercel • Postman • VS Code
+Git • GitHub • Postman • VS Code • Vercel • Render • Cloudinary • Firebase
 
 ---
 
 ## 🌟 Featured Projects
 
-### SWAN Protocol
+### 🔗 Synq — Developer Networking Platform
 
-AI-powered water quality monitoring and analytics platform featuring real-time dashboards, authentication, data visualization, and intelligent insights.
+A full-stack developer networking platform designed to help developers create professional profiles, showcase projects, connect with other developers, and communicate in real time.
 
-### Lost & Found Platform
+**Key Features**
+- Professional developer profiles and project showcases
+- Developer connections and social feed
+- JWT authentication and Google OAuth
+- Email verification and password reset
+- Real-time messaging and notifications using Socket.io
+- Typing indicators, read receipts, and online presence
+- Cursor-based infinite scrolling
+- Cloudinary media uploads
+- Project bookmarking
+- Role-based admin analytics
 
-Full-stack application that helps users report, search, and recover lost items efficiently.
+**Tech:** Next.js 15 • TypeScript • Express.js • MongoDB • Socket.io • Tailwind CSS • JWT
 
-### Real-Time Chat Application
+🔗 [Live Demo](https://synqq-five.vercel.app/) • [GitHub](https://github.com/Akshra-Tiwari/synq)
 
-Backend-focused chat application with authentication, APIs, and scalable architecture.
+---
+
+### 🛡️ FraudSense AI — AI-Powered Fraud Detection Platform
+
+A full-stack fraud detection platform for analyzing financial transactions and identifying potentially fraudulent activity using machine learning and backend APIs.
+
+**Key Features**
+- Financial transaction analysis
+- Machine learning-based fraud prediction
+- Python Flask API integration
+- JWT authentication
+- Role-based dashboards
+- Transaction monitoring
+- Fraud analytics
+- REST APIs
+- Geolocation-based suspicious activity visualization
+
+**Tech:** React.js • Node.js • Express.js • MongoDB • Python Flask • JWT • Machine Learning
+
+🔗 [Live Demo](https://fraudsense-frontend.onrender.com) • [GitHub](https://github.com/Akshra-Tiwari/FDS)
+
+---
+
+### 📚 CampusShare — Academic Resource Sharing Portal
+
+A centralized academic resource-sharing platform that helps students access, organize, and manage educational resources.
+
+**Key Features**
+- Google OAuth authentication
+- Role-based authorization
+- Resource search
+- PDF preview
+- Ratings
+- File management
+- Cloudinary media storage
+- Deployed web application
+
+**Tech:** React.js • Express.js • Firebase • Tailwind CSS • Cloudinary
+
+🔗 [Live Demo](https://campusshare-u6yz.vercel.app/) • [GitHub](https://github.com/Akshra-Tiwari/campusshare)
+
+---
+
+## 🧠 Problem Solving
+
+- 💡 **250+ Data Structures & Algorithms problems solved**
+- 📌 Practicing Java-based DSA
+- 🔎 Topics include:
+  - Arrays & Hashing
+  - Binary Search
+  - Linked Lists
+  - Stacks & Queues
+  - Trees & Graphs
+  - Recursion & Backtracking
+  - Greedy Algorithms
+  - Problem-solving patterns
+
+🔗 [View my LeetCode profile](https://leetcode.com/u/akshratiwari425/)
 
 ---
 
 ## 📈 Current Focus
 
-* Full Stack Development
-* System Design
-* Backend Engineering
-* Data Structures & Algorithms
-* AI Integration in Web Applications
+- Full Stack Development
+- Backend Engineering
+- Data Structures & Algorithms
+- Java
+- REST API Development
+- Real-Time Applications
+- Database Design
+- AI/ML Integration
+- Software Engineering Fundamentals
+
+---
+
+## 🎓 Education
+
+**B.Tech — Computer Science and Engineering**  
+LNCT Group of Colleges, Bhopal  
+Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)  
+2023–2027 | CGPA: 7.6/10
 
 ---
 
 ## 📫 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/akshra-tiwari](https://www.linkedin.com/in/akshra-tiwari/)
-* GitHub: github.com/Akshra-Tiwari
-* Portfolio: https://portfolio-akshra-tiwaris-projects.vercel.app/
+- 💼 [LinkedIn](https://www.linkedin.com/in/akshra-tiwari/)
+- 💻 [GitHub](https://github.com/Akshra-Tiwari)
+- 🌐 [Portfolio](https://portfolio-akshra-tiwaris-projects.vercel.app/)
+- 🧩 [LeetCode](https://leetcode.com/u/akshratiwari425/)
+
 ---
 
-### “Building, learning, and improving one project at a time.”
+### 💻 Building. Learning. Debugging. Improving. 🚀
